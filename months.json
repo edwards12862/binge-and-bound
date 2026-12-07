@@ -1,6 +1,76 @@
 {
   "months": [
     {
+      "id": "2026-12",
+      "label": "December 2026",
+      "book": {
+        "title": "Bury Our Bones in the Midnight Soil",
+        "image": "images/2026-12-book.jpg",
+        "info": {
+          "Summary": "A story of immortality, hunger, and revenge that spans centuries, following three women whose lives tangle like roots.",
+          "Provider": "Tor Books",
+          "Release date": "June 10, 2025",
+          "Where to buy": "Library, Local Bookstore, Amazon, Barnes and Noble",
+          "Genre": "Historical Fantasy, Vampires",
+          "Author": "V.E. Schwab"
+        },
+        "honorable": [
+          {
+            "title": "Books of Doom",
+            "image": "images/2026-12-book-hm1.jpg"
+          },
+          {
+            "title": "Fruit Fly",
+            "image": "images/2026-12-book-hm2.jpg"
+          }
+        ]
+      },
+      "show": {
+        "title": "Pride and Prejudice",
+        "image": "images/2026-12-show.jpg",
+        "info": {
+          "Summary": "A new Netflix adaptation of Jane Austen's classic, following Elizabeth Bennet and her sisters.",
+          "Provider": "Netflix",
+          "Release date": "December 3, 2026",
+          "Where to watch": "Netflix",
+          "Genre": "Period Romance Drama",
+          "Creator": "Dolly Alderton, based on the novel by Jane Austen"
+        },
+        "honorable": [
+          {
+            "title": "Silo",
+            "image": "images/2026-12-show-hm1.jpg"
+          },
+          {
+            "title": "Pluribus",
+            "image": "images/2026-12-show-hm2.jpg"
+          }
+        ]
+      },
+      "movie": {
+        "title": "Avengers: Doomsday",
+        "image": "images/2026-12-movie.jpg",
+        "info": {
+          "Summary": "The Avengers reassemble to face Doctor Doom, played by Robert Downey Jr.",
+          "Provider": "Marvel Studios",
+          "Release date": "December 18, 2026",
+          "Where to watch": "In theaters!",
+          "Genre": "Action, Sci-Fi, Superhero",
+          "Director": "Anthony Russo, Joe Russo"
+        },
+        "honorable": [
+          {
+            "title": "Violent Night 2",
+            "image": "images/2026-12-movie-hm1.jpg"
+          },
+          {
+            "title": "Jumanji",
+            "image": "images/2026-12-movie-hm2.jpg"
+          }
+        ]
+      }
+    },
+    {
       "id": "2026-11",
       "label": "November 2026",
       "book": {

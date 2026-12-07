@@ -436,6 +436,10 @@ dialog#details::backdrop { background: rgba(10, 31, 92, 0.65); }
 }
 .form-button:hover { background: var(--blue); }
 
+/* Join link under the home page title */
+.join { margin: 1.5rem 0 0; }
+.join .form-button { margin-top: 0; }
+
 
 /* ---------- Messages and footer ---------- */
 
